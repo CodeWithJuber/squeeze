@@ -1,0 +1,7 @@
+{
+  "brand": "Squeeze",
+  "cli": "squeeze",
+  "pkg": "@codewithjuber/squeeze",
+  "home": "~/.squeeze",
+  "solo": "squeeze"
+}

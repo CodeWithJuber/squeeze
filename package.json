@@ -1,0 +1,74 @@
+{
+  "name": "@codewithjuber/squeeze",
+  "version": "0.1.0",
+  "description": "Compress a command's output before a coding agent reads it: a filter per command (git, gh, cargo, jest/vitest, pytest, go, tsc, eslint, docker, kubectl, terraform, package installs, ls/grep, curl, psql …) and generic rules that keep errors and failing tests, fold repeats and strip ANSI. Never longer than the raw output, the exit status passes through, the full output recallable with secrets redacted, savings logged. A command line and a library. Zero dependencies.",
+  "keywords": [
+    "agent",
+    "coding-agents",
+    "claude-code",
+    "context-window",
+    "tokens",
+    "output-compression",
+    "cli",
+    "zero-dependency"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./src/squeeze.js",
+    "./filters": "./src/squeeze_filters.js",
+    "./rewrite": "./src/squeeze_rewrite.js",
+    "./store": "./src/squeeze_store.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "squeeze": "bin.js"
+  },
+  "files": [
+    ".claude-plugin/plugin.json",
+    "bin.js",
+    "brand.json",
+    "skills/squeeze/SKILL.md",
+    "src/brand.js",
+    "src/cli/args.js",
+    "src/cli/help_render.js",
+    "src/cli/squeeze.js",
+    "src/command_help.js",
+    "src/commands.js",
+    "src/commands_squeeze.js",
+    "src/fmt.js",
+    "src/injection.js",
+    "src/jsonc.js",
+    "src/math.js",
+    "src/secrets.js",
+    "src/squeeze.js",
+    "src/squeeze_filters.js",
+    "src/squeeze_filters_ops.js",
+    "src/squeeze_rewrite.js",
+    "src/squeeze_store.js",
+    "src/transcripts.js"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test --import ./test/_setup.js test/squeeze.test.js test/squeeze_filters.test.js test/squeeze_rewrite.test.js test/squeeze_store.test.js"
+  },
+  "author": "CodeWithJuber",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CodeWithJuber/squeeze.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CodeWithJuber/squeeze/issues"
+  },
+  "homepage": "https://github.com/CodeWithJuber/squeeze#readme",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "forgekit": {
+    "commit": "1de297d1bbaf171d979058c087c9a21016dddb29",
+    "treeHash": "3343ebfc04c546a106ddd3da5c14f325c6a96f0ac4366e7fdf6adac668275a7c"
+  }
+}
